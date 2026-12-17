@@ -1,0 +1,23 @@
+# Lingkungan & cache Python
+.venv/
+__pycache__/
+*.pyc
+
+# Hasil build & file lokal
+build/
+android/local.properties
+*.apk
+*.idsig
+
+# Rahasia: jangan pernah diunggah
+*.jks
+*.keystore
+keystore.properties
+
+# Pengaturan alat di komputer ini
+.claude/
+
+# Dokumen pribadi / tugas (hapus baris ini bila memang ingin diunggah)
+Netbaca - Mobile Application Development.pdf
+Aplikasi Baca Tunanetra.html
+fix-redmi-note9.diff
