@@ -70,5 +70,4 @@ Detail teknis:
 - Windows tidak berubah: tetap memakai Piper dari folder `tts/` lewat backend Python.
 
 ## Catatan
-- Kode Rust/Tauri lama sudah tidak dipakai (arsip di `D:\Netbaca-share\arsip-rust`).
 - Lisensi proyek di layar Lisensi diisi "MIT" sementara; ganti di `dist/app.js` (`viewLicense`).
